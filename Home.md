@@ -23,7 +23,7 @@ Wind controller was made, incorporating lift generated
 by sail segments.
 
 I'm using delphi 10.1 Berlin. Code compiles for VCL 
-with minimal changes. Code uses operation overload
+with minimal changes. Code uses operator overload
 for vector math (older versions of the compiler may
 not work because of that)
 
