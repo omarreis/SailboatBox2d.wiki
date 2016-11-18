@@ -83,7 +83,7 @@ you may turn on the autopilot.
 Auto pilot algorithm needs improvement urgently,
 as the boat course oscillates constantly.
 Funny this is a problem also found in real boats.
-The boat can do scary Chinese jibes and
+The boat can also do scary Chinese jibes and
 sails are destroyed by strong winds.
 
 Pressing V key activates the vectors view, with
