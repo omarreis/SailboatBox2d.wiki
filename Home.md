@@ -88,8 +88,11 @@ Funny this is a problem also found in real boats.
 The boat can also do scary Chinese jibes and
 sails are destroyed by strong winds.
 
-Pressing V key activates the vectors view, with
-real time stats.
+You can set the app Camera to follow the boat (press . )
+In order to indicate movement in relation to the sea,
+random wave particles are added. Boat also produces wake particles. 
+
+Pressing V key activates the vectors view, with real time stats.
 
 I used Delphi 10.1 Berlin. Code compiles for VCL with minimal changes. 
 Code uses operator overload for vector math (older versions of the compiler may
