@@ -18,5 +18,9 @@ Choose the first test (aa-Sailboat)
     / show/hide joints
     V show vectors (forces/wind/boat speed)
 
+In order for the sails to inflate realisticaly, a new
+Wind controller was made, incorporating lift generated
+by sail segments.
+
 
 
