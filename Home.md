@@ -3,6 +3,10 @@
 To run this code, compile **TestBed_FM_Mobile**,
 (a fork of [FMXExpress/box2d-firemonkey](https://github.com/FMXExpress/box2d-firemonkey))
 
+![sailboat on iphone](http://www.tecepe.com.br/nav/images/sailboat1.png)
+
+**box2d-Firemonkey**
+
 I made a few changes to **box2d-firemonkey** source,
 so use the box2d version in this branch.
 
@@ -41,8 +45,6 @@ by ropeJoints and distanceJoints.
 
 Since this is a top-down boat view, 
 box2d gravity was set to zero.
-
-![sailboat on iphone](http://www.tecepe.com.br/nav/images/sailboat1.png)
 
 Sails are build with edge shapes connected by revolute joints,
 using box2d BuildRope() method. The other end of the
