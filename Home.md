@@ -76,6 +76,8 @@ you may turn on the autopilot.
 Auto pilot algorithm needs improvement urgently,
 as the boat course oscillates constantly.
 Funny this is a problem also found in real boats.
+The boat can do scary Chinese jibes and
+sails are destroyed by strong winds.
 
 I used Delphi 10.1 Berlin. Code compiles for VCL with minimal changes. 
 Code uses operator overload for vector math (older versions of the compiler may
