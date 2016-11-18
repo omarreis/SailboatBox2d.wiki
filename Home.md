@@ -20,8 +20,9 @@ Choose the first test (aa-Sailboat)
     V show vectors (sail/keel/rudder forces/wind speed/boat speed)
 
 In order for the sails to inflate realisticaly, a new
-Wind controller was made, incorporating lift generated
-by sail segments (Default box2d wind controller generates only drag)
+wind controller was made, incorporating lift generated
+by sail segments (Default box2d wind controller generates only drag).
+Without lift, a sailboat cannot sail upwind.
 
 I'm using delphi 10.1 Berlin. Code compiles for VCL 
 with minimal changes. Code uses operator overload
