@@ -67,7 +67,7 @@ to the flow, known as lift.
 
 Lift grows fast with the angle of attack, but at
 some point the flow pattern behind the foil collapses
-and the lift reduces dramatically. This is called stol angle.
+and the lift reduces dramatically. This is called stall angle.
 Drag, on the other hand, grows more or less constantly with angle.
 
 Each sail segment has an edge shape and generates 
@@ -98,7 +98,8 @@ to speed squared, boat cross section and fluid density.
 
 Boat course is controlled by actually 
 changing the rudder angle. When you get bored,
-you may turn on the autopilot.
+you may turn on the autopilot. It will try
+to keep the current course.
 
 Auto pilot algorithm needs improvement,
 as the boat course oscillates constantly.
