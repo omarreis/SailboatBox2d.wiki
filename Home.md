@@ -8,7 +8,7 @@ so use the box2d version in this branch.
 - increased the max polygon size from 8 to 10
 - Fixed a bug with 64b compilers
 - Added a on-screen keyboard for iOS devices
-Once you run the app, choose the first test (**aa_Sailboat**)
+Once you run the app, choose the first test (**aa_Sailboat**).
 
     Keys
     JK adjust jib sheet
