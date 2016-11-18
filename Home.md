@@ -74,7 +74,7 @@ changing the rudder angle. When you get bored,
 you may turn on the autopilot.
 
 Auto pilot algorithm needs improvement urgently,
-as the boat course oscillates.
+as the boat course oscillates constantly.
 Funny this is a problem also found in real boats.
 
 I used Delphi 10.1 Berlin. Code compiles for VCL with minimal changes. 
