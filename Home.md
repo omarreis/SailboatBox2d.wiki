@@ -35,10 +35,10 @@ In order for the sails to inflate realistically, a new
 wind controller was made, incorporating lift generated
 by sail segments (Default box2d wind controller generates only drag).
 Without lift, a sailboat cannot sail upwind.
+Keel and rudder also generate lift and drag.
 
-I'm using Delphi 10.1 Berlin. Code compiles for VCL 
-with minimal changes. Code uses operator overload
-for vector math (older versions of the compiler may
+I used Delphi 10.1 Berlin. Code compiles for VCL with minimal changes. 
+Code uses operator overload for vector math (older versions of the compiler may
 not work because of that)
 
 
