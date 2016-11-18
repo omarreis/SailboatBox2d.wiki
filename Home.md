@@ -61,7 +61,7 @@ A crude model for a sail, I guess.
 
 Physical constants that appear here and there are
 mostly guesses, adjusted to get boat like behavior. 
-This first version  is not not rigorous 
+This first version  is not rigorous 
 in terms of actual boat physics.
 
 There are some cheats to prevent unrealistic behaviors.
