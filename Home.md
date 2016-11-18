@@ -42,6 +42,8 @@ by ropeJoints and distanceJoints.
 Since this is a top-down boat view, 
 box2d gravity was set to zero.
 
+![sailboat on iphone](http://www.tecepe.com.br/nav/images/sailboat1.png)
+
 Sails are build with edge shapes connected by revolute joints,
 using box2d BuildRope() method. The other end of the
 sail was linked to the boat by a rope joint (aka sheet) 
