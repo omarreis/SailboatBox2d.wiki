@@ -54,7 +54,7 @@ box2d gravity was set to zero.
 Each sail segment has an edge shape and generates 
 lift/drag force combination, as if they where 
 slender, flat plates, free standing on steady flow of air.
-The lift/drag calculation assumes that.
+The used lift/drag calculation assumes that.
 A crude model for a sail, I guess.
 
 Physical constants that appear here and there are
@@ -63,14 +63,18 @@ This first version  is not not rigorous
 in terms of actual boat physics.
 
 There are some cheats to prevent unrealistic behaviors.
-These should be removed in the future.
+Those should be removed in the future.
 
 Keel and rudder are also considered flat plates
 with lift/drag, this time on the water.
+Since water is much denser than air, small
+angles of attack in the keel and rudder
+generate large forces. So angles of attack
+on those foils are generally small.
 
 Boat hull generates a combination of form drag 
-and superficial drag, mostly proportional 
-to speed squared, size and fluid density.
+and superficial drag, proportional 
+to speed squared, boat cross section and fluid density.
 
 Boat course is controlled by actually 
 changing the rudder angle. When you get bored,
