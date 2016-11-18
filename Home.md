@@ -39,6 +39,9 @@ This boat has 2 sails (main and jib), hull, mast, boom,
 rudder, jib traveller. Sails are jointed to boat parts
 by ropeJoints and distanceJoints.
 
+Since this is a top-down boat view, 
+box2d gravity was set to zero.
+
 Sails are build with edge shapes connected by revolute joints,
 using box2d BuildRope() method. The other end of the
 sail was linked to the boat by a rope joint (aka sheet) 
@@ -50,14 +53,25 @@ by sail segments (Default box2d wind controller generates only drag).
 Without lift, a sailboat cannot sail upwind.
 Keel and rudder also generate lift and drag.
 
-Since this is a top-down boat view, 
-box2d gravity was set to zero.
+Shapes placed on fluid flow are subject to forces,
+according to their form. Most of the time the force 
+is in the direction of the flow (aka drag). 
+But slender shapes, like plates or foils, 
+placed pointing against the flow,
+have little drag and a large force perpendicular 
+to the flow, known as lift.
+
+Lift grows fast with the angle of attack, but at
+some point the flow pattern behind the foil collapses
+and the lift reduces dramatically. This is called stol angle.
+Drag, on the other hand, grows more or less constantly with angle.
 
 Each sail segment has an edge shape and generates 
 lift/drag force combination, as if they where 
 slender, flat plates, free standing on steady flow of air.
-The used lift/drag calculation assumes that.
-A crude model for a sail, I guess.
+A crude model for a sail, I guess. 
+
+**Cheats**
 
 Physical constants that appear here and there are
 mostly guesses, adjusted to get boat like behavior. 
@@ -68,7 +82,7 @@ There are some cheats to prevent unrealistic behaviors.
 Those should be removed in the future.
 
 Keel and rudder are also considered flat plates
-with lift/drag, this time on the water.
+with lift/drag, but this time on the water.
 Since water is much denser than air, small
 angles of attack in the keel and rudder
 generate large forces. So angles of attack
