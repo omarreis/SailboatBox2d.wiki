@@ -35,9 +35,9 @@ Sailboat code is inside /TestBed/Sailboat/ in files:
     omSailboatHelper.pas  - related classes and procedures 	 
     uLiftDragCalculator.pas - angle-of-attack --> Lift-Drag calculator 
 
-# Physics
+**boat physics**
 
-The boat has 2 sails (main and jib), hull, mast, boom,
+This boat has 2 sails (main and jib), hull, mast, boom,
 rudder, jib traveller. Sails are jointed to boat parts
 by ropeJoints and distanceJoints.
 
@@ -52,13 +52,14 @@ box2d gravity was set to zero.
 
 Each sail segment has an edge shape and generates 
 lift/drag force combination, as if they where 
-slender, flat plates, on steady flow of air.
+slender, flat plates, free standing on steady flow of air.
 The lift/drag calculation assumes that.
+A crude model for a sail, I guess.
 
 Physical constants that appear here and there are
-mostly a guess, adjusted to get boat behaviour. 
-It is not rigorous in terms of actual boat physics.
-A crude model for a sail, I'm affraid.
+mostly guesses, adjusted to get boat like behavior. 
+This first version  is not not rigorous 
+in terms of actual boat physics.
 
 Keel and rudder are also considered flat plates
 with lift/drag, this time on the water.
