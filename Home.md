@@ -55,6 +55,9 @@ Each sail segment has an edge shape and generates
 lift/drag force combination, as if they where 
 slender, flat plates, free standing on steady flow of air.
 The lift/drag calculation assumes that.
+Force vectors from segments are added up
+and can be seem. The projection of the sail force in 
+the boat direction is the thing to be maximized. 
 A crude model for a sail, I guess.
 
 Physical constants that appear here and there are
