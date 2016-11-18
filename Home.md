@@ -7,6 +7,7 @@ I made a few changes to **box2d-firemonkey** source,
 so use the box2d version in this branch.
 
     increased the max polygon size from 8 to 10
+    enabled op overload in Physics2D.inc 
     fixed a bug with 64b compilers
     added a on-screen keyboard for iOS devices
 
