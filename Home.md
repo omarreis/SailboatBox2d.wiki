@@ -11,7 +11,8 @@ Choose the first test (aa-Sailboat)
     JK adjust jib sheet
     UI adjust main sail sheet
     NM adjust main outhaul
-    FG adjust rudder. Steer the boat. If autopilot is engaged, inc/dec target course
+    FG adjust rudder. Steer the boat. 
+       If autopilot is engaged, inc/dec target course
     Q release boat anchor. Boat starts sailing
     . Follow boat with camera
     , toggle autopilot
