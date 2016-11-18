@@ -21,7 +21,7 @@ Choose the first test (aa-Sailboat)
 
 In order for the sails to inflate realisticaly, a new
 Wind controller was made, incorporating lift generated
-by sail segments.
+by sail segments (Default box2d wind controller generates only drag)
 
 I'm using delphi 10.1 Berlin. Code compiles for VCL 
 with minimal changes. Code uses operator overload
