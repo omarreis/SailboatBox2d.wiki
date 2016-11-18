@@ -10,7 +10,7 @@ so use the box2d version in this branch.
 - Added a on-screen keyboard for iOS devices
 Once you run the app, choose the first test (**aa_Sailboat**)
 
-    **Keys**
+    Keys
     JK adjust jib sheet
     UI adjust main sail sheet
     NM adjust main outhaul
