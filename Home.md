@@ -7,16 +7,16 @@ So use the version in this branch.
 
 Choose the first test (aa-Sailboat)
 
-Keys
-JK adjust jib sheet
-UI adjust main sail sheet
-NM adjust main outhaul
-FG adjust rudder. Steer the boat
-Q release boat anchor. Boat starts sailing
-. Follow boat with camera
-, toggle autopilot
-/ show/hide joints
-V show vectors (forces/wind/boat speed)
+    Keys
+    JK adjust jib sheet
+    UI adjust main sail sheet
+    NM adjust main outhaul
+    FG adjust rudder. Steer the boat
+    Q release boat anchor. Boat starts sailing
+    . Follow boat with camera
+    , toggle autopilot
+    / show/hide joints
+    V show vectors (forces/wind/boat speed)
 
 
 
