@@ -1,4 +1,4 @@
-SailboatBox2d wiki
+# SailboatBox2d wiki
 
 To run this code, compile **TestBed_FM_Mobile**,
 (a fork of [FMXExpress/box2d-firemonkey](https://github.com/FMXExpress/box2d-firemonkey))
@@ -10,7 +10,7 @@ so use the box2d version in this branch.
 - Added a on-screen keyboard for iOS devices
 Once you run the app, choose the first test (**aa_Sailboat**)
 
-    Keys
+    **Keys**
     JK adjust jib sheet
     UI adjust main sail sheet
     NM adjust main outhaul
@@ -25,7 +25,7 @@ Once you run the app, choose the first test (**aa_Sailboat**)
 Sails are build with edges connected by revolute joints,
 using BuildRope().
 
-Boat has 2 sails (main and jib), hull, mast, boom,
+The boat has 2 sails (main and jib), hull, mast, boom,
 rudder, jib traveller. Sails are jointed to boat parts
 by ropeJoints and distanceJoints.
 
