@@ -100,7 +100,7 @@ Boat course is controlled by actually
 changing the rudder angle. When you get bored,
 you may turn on the autopilot.
 
-Auto pilot algorithm needs improvement urgently,
+Auto pilot algorithm needs improvement,
 as the boat course oscillates constantly.
 Funny this is a problem also found in real boats.
 The boat can also do scary Chinese jibes and
