@@ -10,11 +10,11 @@ so use the box2d version in this branch.
 - Added a on-screen keyboard for iOS devices
 Once you run the app, choose the first test (**aa_Sailboat**).
 
-    Keys
+    Keys    
     JK trim jib sheet
     UI trim main sail sheet
     NM trim main outhaul
-    FG adjust rudder. Steer the boat. If autopilot is engaged, inc/dec target course
+    FG adjust rudder. Steer the boat. If autopilot is on, inc/dec target course
     Q release boat anchor. Boat starts sailing
     . Follow boat with camera
     , toggle autopilot
