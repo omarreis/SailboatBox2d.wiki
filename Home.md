@@ -67,6 +67,14 @@ Boat hull generates a combination of form drag
 and superficial drag, mostly proportional 
 to speed squared, size and fluid density.
 
+Boat course is controlled by actually 
+changing the rudder angle. When you get bored,
+you may turn on the autopilot.
+
+Auto pilot algorithm needs improvement urgently,
+as the boat course oscillates.
+Funny this is a problem also found in real boats.
+
 I used Delphi 10.1 Berlin. Code compiles for VCL with minimal changes. 
 Code uses operator overload for vector math (older versions of the compiler may
 not work because of that)
