@@ -15,6 +15,7 @@ so use the box2d version in this branch.
 Once you run the app, choose the first test (**aa_Sailboat**).
 
     Keys    
+    AWSD change true wind direction and speed  
     JK trim jib sheet
     UI trim main sail sheet
     NM trim main outhaul
