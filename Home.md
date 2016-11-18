@@ -16,7 +16,7 @@ Choose the first test (aa-Sailboat)
     . Follow boat with camera
     , toggle autopilot
     / show/hide joints
-    V show vectors (forces/wind/boat speed)
+    V show vectors (sail/keel/rudder forces/wind speed/boat speed)
 
 In order for the sails to inflate realisticaly, a new
 Wind controller was made, incorporating lift generated
