@@ -3,7 +3,7 @@ SailboatBox2d wiki
  To run this code, compile the testbed fmx for mobile app
 
 I made a few changes to box2d-firemonkey source,
-So use the version in this branch.
+so use the box2d version in this branch.
 
 Choose the first test (aa-Sailboat)
 
@@ -23,8 +23,8 @@ Wind controller was made, incorporating lift generated
 by sail segments.
 
 I'm using delphi 10.1 Berlin. Code compiles for VCL 
-With minimal changes. Code uses operation overload
+with minimal changes. Code uses operation overload
 for vector math (older versions of the compiler may
-Not work because of that)
+not work because of that)
 
 
