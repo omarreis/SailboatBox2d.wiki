@@ -1,11 +1,14 @@
 SailboatBox2d wiki
 
- To run this code, compile the testbed fmx for mobile app
+To run this code, compile **TestBed_FM_Mobile**,
+(a fork of FMXExpress/box2d-firemonkey)
 
-I made a few changes to box2d-firemonkey source,
+I made a few changes to **box2d-firemonkey** source,
 so use the box2d version in this branch.
-
-Choose the first test (aa-Sailboat)
+- increased the max polygon size from 8 to 10
+- Fixed a bug with 64b compilers
+- Added a on-screen keyboard for iOS devices
+Once you run the app, choose the first test (**aa_Sailboat**)
 
     Keys
     JK adjust jib sheet
@@ -26,12 +29,12 @@ Boat has 2 sails (main and jib), hull, mast, boom,
 rudder, jib traveller. Sails are jointed to boat parts
 by ropeJoints and distanceJoints.
 
-In order for the sails to inflate realisticaly, a new
+In order for the sails to inflate realistically, a new
 wind controller was made, incorporating lift generated
 by sail segments (Default box2d wind controller generates only drag).
 Without lift, a sailboat cannot sail upwind.
 
-I'm using delphi 10.1 Berlin. Code compiles for VCL 
+I'm using Delphi 10.1 Berlin. Code compiles for VCL 
 with minimal changes. Code uses operator overload
 for vector math (older versions of the compiler may
 not work because of that)
