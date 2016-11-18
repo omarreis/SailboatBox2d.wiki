@@ -17,7 +17,13 @@ Choose the first test (aa-Sailboat)
     . Follow boat with camera
     , toggle autopilot
     / show/hide joints
-    V show vectors (sail/keel/rudder forces/wind speed/boat speed)
+    V show vectors (sail/keel/rudder forces/wind speed/boat speed). 
+
+Sail are build with edges connected by revolute joints,
+using BuildRope() func. 
+
+Boat has 2 sails (main and jib), hull, mast, boom,
+rudder, jib traveller.
 
 In order for the sails to inflate realisticaly, a new
 wind controller was made, incorporating lift generated
