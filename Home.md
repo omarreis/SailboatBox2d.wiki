@@ -26,9 +26,6 @@ Once you run the app, choose the first test (**aa_Sailboat**).
     / show/hide joints
     V show vectors (sail/keel/rudder forces/wind speed/boat speed). 
 
-Sails are build with edges connected by revolute joints,
-using BuildRope().
-
 Sailboat code is inside /TestBed/Sailboat/ in files:
 
     USailboatTest.pas 	  - Test class
@@ -41,6 +38,10 @@ Sailboat code is inside /TestBed/Sailboat/ in files:
 This boat has 2 sails (main and jib), hull, mast, boom,
 rudder, jib traveller. Sails are jointed to boat parts
 by ropeJoints and distanceJoints.
+
+Sails are build with edge shapes connected by revolute joints,
+using box2d BuildRope() method. The other side of the
+rope was constrained to a rope (sheet) like on a real boat.
 
 In order for the sails to inflate realistically, a new
 wind controller was made, incorporating lift generated
