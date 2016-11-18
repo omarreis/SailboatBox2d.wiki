@@ -19,11 +19,12 @@ Choose the first test (aa-Sailboat)
     / show/hide joints
     V show vectors (sail/keel/rudder forces/wind speed/boat speed). 
 
-Sail are build with edges connected by revolute joints,
-using BuildRope() func. 
+Sails are build with edges connected by revolute joints,
+using BuildRope().
 
 Boat has 2 sails (main and jib), hull, mast, boom,
-rudder, jib traveller.
+rudder, jib traveller. Sails are jointed to boat parts
+by ropeJoints and distanceJoints.
 
 In order for the sails to inflate realisticaly, a new
 wind controller was made, incorporating lift generated
