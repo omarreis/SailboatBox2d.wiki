@@ -113,6 +113,8 @@ random wave particles are added. Boat also produces wake particles.
 
 Pressing V key activates the vectors view, with real time stats.
 
+[Youtube video](https://youtu.be/50Omdka_yx8)
+
 I used Delphi 10.1 Berlin. Code compiles for VCL with minimal changes. 
 Code uses operator overload for vector math (older versions of the compiler may
 not work because of that)
