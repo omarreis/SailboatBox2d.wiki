@@ -29,10 +29,13 @@ Sails are build with edges connected by revolute joints,
 using BuildRope().
 
 Sailboat code is inside /TestBed/Sailboat/ in files:
-    USailboatTest.pas 	  - Test
-    omSailboat.pas 	
-    omSailboatHelper.pas 	
-    uLiftDragCalculator.pas  
+
+    USailboatTest.pas 	  - Test class
+    omSailboat.pas 	  - TSailboat class
+    omSailboatHelper.pas  - related classes and procedures 	 
+    uLiftDragCalculator.pas - angle-of-attack --> Lift-Drag calculator 
+
+# Physics
 
 The boat has 2 sails (main and jib), hull, mast, boom,
 rudder, jib traveller. Sails are jointed to boat parts
@@ -43,6 +46,26 @@ wind controller was made, incorporating lift generated
 by sail segments (Default box2d wind controller generates only drag).
 Without lift, a sailboat cannot sail upwind.
 Keel and rudder also generate lift and drag.
+
+Since this is a top-down boat view, 
+box2d gravity was set to zero.
+
+Each sail segment has an edge shape and generates 
+lift/drag force combination, as if they where 
+slender, flat plates, on steady flow of air.
+The lift/drag calculation assumes that.
+
+Physical constants that appear here and there are
+mostly a guess, adjusted to get boat behaviour. 
+It is not rigorous in terms of actual boat physics.
+A crude model for a sail, I'm affraid.
+
+Keel and rudder are also considered flat plates
+with lift/drag, this time on the water.
+
+Boat hull generates a combination of form drag 
+and superficial drag, mostly proportional 
+to speed squared, size and fluid density.
 
 I used Delphi 10.1 Berlin. Code compiles for VCL with minimal changes. 
 Code uses operator overload for vector math (older versions of the compiler may
