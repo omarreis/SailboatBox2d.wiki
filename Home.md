@@ -72,7 +72,7 @@ Drag, on the other hand, grows more or less constantly with angle.
 
 Each sail segment has an edge shape and generates 
 lift/drag force combination, as if they where 
-slender, flat plates, free standing on steady flow of air.
+flat plates, free standing on steady flow of air.
 A crude model for a sail, I guess. 
 
 **Cheats**
