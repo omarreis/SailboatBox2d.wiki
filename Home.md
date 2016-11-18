@@ -1,7 +1,7 @@
 SailboatBox2d wiki
 
 To run this code, compile **TestBed_FM_Mobile**,
-(a fork of FMXExpress/box2d-firemonkey)
+(a fork of [FMXExpress/box2d-firemonkey](https://github.com/FMXExpress/box2d-firemonkey))
 
 I made a few changes to **box2d-firemonkey** source,
 so use the box2d version in this branch.
