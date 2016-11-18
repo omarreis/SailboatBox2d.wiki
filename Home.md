@@ -40,8 +40,9 @@ rudder, jib traveller. Sails are jointed to boat parts
 by ropeJoints and distanceJoints.
 
 Sails are build with edge shapes connected by revolute joints,
-using box2d BuildRope() method. The other side of the
-rope was constrained to a rope (sheet) like on a real boat.
+using box2d BuildRope() method. The other end of the
+sail was linked to the boat by a rope joint (aka sheet) 
+like on a real boat.
 
 In order for the sails to inflate realistically, a new
 wind controller was made, incorporating lift generated
