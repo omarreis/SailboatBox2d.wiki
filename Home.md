@@ -10,6 +10,7 @@ so use the box2d version in this branch.
     enabled op overload in Physics2D.inc 
     fixed a bug with 64b compilers
     added a on-screen keyboard for iOS devices
+    added m_debugDrawer.DrawSmallText() to draw texts in world positions
 
 Once you run the app, choose the first test (**aa_Sailboat**).
 
@@ -26,6 +27,12 @@ Once you run the app, choose the first test (**aa_Sailboat**).
 
 Sails are build with edges connected by revolute joints,
 using BuildRope().
+
+Sailboat code is inside /TestBed/Sailboat/ in files:
+    USailboatTest.pas 	  - Test
+    omSailboat.pas 	
+    omSailboatHelper.pas 	
+    uLiftDragCalculator.pas  
 
 The boat has 2 sails (main and jib), hull, mast, boom,
 rudder, jib traveller. Sails are jointed to boat parts
