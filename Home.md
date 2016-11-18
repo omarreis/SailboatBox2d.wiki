@@ -11,11 +11,10 @@ so use the box2d version in this branch.
 Once you run the app, choose the first test (**aa_Sailboat**).
 
     Keys
-    JK adjust jib sheet
-    UI adjust main sail sheet
-    NM adjust main outhaul
-    FG adjust rudder. Steer the boat. 
-       If autopilot is engaged, inc/dec target course
+    JK trim jib sheet
+    UI trim main sail sheet
+    NM trim main outhaul
+    FG adjust rudder. Steer the boat. If autopilot is engaged, inc/dec target course
     Q release boat anchor. Boat starts sailing
     . Follow boat with camera
     , toggle autopilot
