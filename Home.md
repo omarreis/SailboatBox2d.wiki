@@ -1,6 +1,7 @@
 # SailboatBox2d wiki
 
-To run this code, compile **TestBed_FM_Mobile**,
+This code implements a physical sailboat model, top down, in 2D.
+To run it, compile **TestBed_FM_Mobile**,
 (a fork of [FMXExpress/box2d-firemonkey](https://github.com/FMXExpress/box2d-firemonkey))
 
 ![sailboat on iphone](http://www.tecepe.com.br/nav/images/sailboat1.png)
