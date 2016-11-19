@@ -69,12 +69,12 @@ to the flow, known as lift.
 
 Lift grows fast with the angle of attack, but at
 some point the flow pattern behind the foil collapses
-and the lift reduces dramatically. This is called stall angle.
+and lift reduces dramatically. This is called stall angle.
 Drag, on the other hand, grows more or less constantly with angle.
 
-Each sail segment has an edge shape and generates 
-lift/drag force combination, as if they where 
-flat plates, free standing on steady flow of air.
+Each sail segment in this version has an edge shape 
+and generates lift/drag force combination, as flat plates, 
+free standing on steady flow of air.
 A crude model for a sail, I guess. 
 
 **Cheats**
