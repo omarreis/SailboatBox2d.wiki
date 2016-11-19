@@ -20,16 +20,17 @@ so use the box2d version in this branch.
 Once you run the app, choose the first test (**aa_Sailboat**).
 
     Keys    
-    AWSD change true wind direction and speed  
+    AWSD change true wind direction and speed 
+    + - Zoom 
+    . Follow boat with camera
     JK trim jib sheet
     UI trim main sail sheet
     NM trim main outhaul
     FG adjust rudder. Steer the boat. If autopilot is on, inc/dec target course
-    Q release boat anchor. Boat starts sailing
-    . Follow boat with camera
+    Q release boat anchor. Boat starts sailing...
     , toggle autopilot
     / show/hide joints
-    V show vectors (sail/keel/rudder forces/wind speed/boat speed). 
+    V show/hide vectors (sail/keel/rudder forces/wind speed/boat speed). 
 
 Sailboat code is inside /TestBed/Sailboat/ in files:
 
