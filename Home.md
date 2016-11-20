@@ -61,15 +61,15 @@ Keel and rudder also generate lift and drag.
 
 Shapes placed on fluid flow are subject to forces,
 according to their form. Most of the time the force 
-is in the direction of the flow (aka drag). 
+is in the direction of the flow ( drag ). 
 But slender shapes, like plates or foils, 
-placed pointing against the flow,
+positioned with small angles to the flow,
 have little drag and a large force perpendicular 
 to the flow, known as lift.
 
 Lift grows fast with the angle of attack, but at
 some point the flow pattern behind the foil collapses
-and lift reduces dramatically. This is called stall angle.
+and lift reduces dramatically. This is the stall angle.
 Drag, on the other hand, grows more or less constantly with angle.
 
 Each sail segment in this version has an edge shape 
